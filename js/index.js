@@ -84,7 +84,7 @@ ButtonSound.addEventListener("click", () => {
     soundGame.muted = false;
     allSettingsBtn[0].classList.add("selected");
     allSettingsBtn[0].nextElementSibling.classList.remove("selected");
-    localStorage.setItem("ValueSound", soundGame.muted);
+    localStorage.removeItem("ValueSound");
 
     ButtonSound.firstElementChild.classList.toggle("active");
     ButtonSound.lastElementChild.classList.toggle("active");
@@ -94,6 +94,7 @@ ButtonSound.addEventListener("click", () => {
     allSettingsBtn[1].previousElementSibling.classList.remove("selected");
     ButtonSound.lastElementChild.classList.toggle("active");
     ButtonSound.firstElementChild.classList.toggle("active");
+    localStorage.setItem("ValueSound", soundGame.muted);
   }
 });
 
