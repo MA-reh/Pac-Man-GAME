@@ -8,7 +8,6 @@ let player = document.querySelector(".game-frame .player"),
   controlsGame = document.querySelectorAll(
     "#Game .controls-game .control .control-move"
   ),
-  allWalls = document.querySelectorAll(".wall"),
   closeGame = popUpGame.querySelector(".title-game .close-game"),
   spanCounter = document.querySelector("#Game .title-game span.counter"),
   counter = 0,
