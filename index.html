@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PAC MAN Game</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/fontes.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/globle.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/index.responsive.css" />
+    <link
+      rel="shortcut icon"
+      href="images/PAC_Chracter.svg"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <header id="Home">
+      <div class="container">
+        <img src="images/PAC_Chracter.svg" alt="PAC_Chracter" />
+        <img src="images/PAC_Chracter.svg" alt="PAC_Chracter" />
+        <img src="images/PAC_Chracter.svg" alt="PAC_Chracter" />
+        <img src="images/PAC_Chracter.svg" alt="PAC_Chracter" />
+        <img src="images/PAC_Chracter.svg" alt="PAC_Chracter" />
+        <div class="content">
+          <img
+            src="images/pacman_logo.png"
+            alt="PacMan_logo"
+            class="img-fluid"
+          />
+          <button class="btn-play font-1" id="gamePlay">Play</button>
+          <button class="btn-settings font-1" id="settings">Settings</button>
+        </div>
+        <footer>
+          <p class="footer m-0">
+            © 2025 Created By : <span class=""> Mohammed_Ayman(MÀ) </span>, Ltd.
+            | All Rights Reserved .
+          </p>
+        </footer>
+      </div>
+    </header>
+
+    <section id="Game">
+      <div class="title-game">
+        <div class="counter-number">
+          <h5 class="font-1">Your Score</h5>
+          <span class="counter font-1">0</span>
+        </div>
+
+        <div class="highest-number">
+          <h5 class="font-1">High Score</h5>
+          <span class="highest-score font-1">0</span>
+        </div>
+        <i class="fa-solid fa-xmark close-game"></i>
+
+        <div class="MutedSoundsImages" id="MutedSoundsImages">
+          <i class="fa-solid fa-volume-high soundOn"></i>
+          <i class="fa-solid fa-volume-xmark soundOff"></i>
+        </div>
+      </div>
+      <div class="game-frame">
+        <div class="box-game">
+          <div class="wall"></div>
+          <div class="wall"></div>
+          <div class="wall"></div>
+          <div class="wall"></div>
+          <div class="wall"></div>
+          <div class="wall"></div>
+
+          <div class="player" id="pacman">
+            <img
+              src="images/PAC_Chracter.svg"
+              alt="PAC_MAN_character"
+              class="img-fluid"
+            />
+            <img
+              src="images/PAC_Chracter_full_chracter.svg"
+              alt="PAC_Chracter_full_chracter"
+              class="img-fluid d-none"
+            />
+            <img
+              src="images/PAC_Chracter_Purple.svg"
+              alt="PAC_Chracter_Purple"
+              class="img-fluid d-none"
+            />
+            <img
+              src="images/PAC_Chracter_full_chracter_Purple.svg"
+              alt="PAC_Chracter_Purple"
+              class="img-fluid d-none"
+            />
+          </div>
+          <div class="food">
+            <span></span>
+          </div>
+        </div>
+      </div>
+      <div class="controls-game">
+        <div class="container">
+          <div class="row">
+            <div class="UpArrow control mb-3">
+              <button class="control-move mx-auto">
+                <i class="fa-solid fa-arrow-up"></i>
+              </button>
+            </div>
+            <div class="LeftArrow control col-4">
+              <button class="control-move">
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+            </div>
+            <div class="DownArrow control col-4">
+              <button class="control-move">
+                <i class="fa-solid fa-arrow-down"></i>
+              </button>
+            </div>
+            <div class="RightArrow control col-4">
+              <button class="control-move">
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Settings">
+      <div class="box">
+        <i class="fa-solid fa-xmark close-settings"></i>
+        <div class="container">
+          <div class="row">
+            <div class="lineSettings mb-2">
+              <h4 class="">Sound Game</h4>
+              <div class="buttons">
+                <button class="selected">on</button>
+                <button class="">off</button>
+              </div>
+            </div>
+            <div class="lineSettings mb-2">
+              <h4 class="">Show FPS</h4>
+              <div class="buttons">
+                <button class="">on</button>
+                <button class="selected">off</button>
+              </div>
+            </div>
+            <div class="lineSettings">
+              <h4 class="">Color Player</h4>
+              <div class="buttons">
+                <button class="">Purple</button>
+                <button class="selected">Yellow</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <audio
+      src="sounds/SoundGamePacMan.mpeg"
+      controls
+      loop
+      autoplay
+      hidden
+      id="MainSound"
+    ></audio>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

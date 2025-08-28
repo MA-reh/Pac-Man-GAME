@@ -1,0 +1,357 @@
+#Home {
+    background: #0f0c29;
+    background: -webkit-linear-gradient(to right, #24243e, #302b63, #0f0c29);
+    background: linear-gradient(to right, #24243e, #302b63, #0f0c29);
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+}
+
+#Home .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+}
+
+#Home .container>img {
+    animation-duration: 4s;
+    position: absolute;
+    z-index: 0;
+    transform: translate(-50%, -50%);
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+}
+
+#Home .container>img:nth-of-type(odd) {
+    animation-name: strate;
+}
+
+#Home .container>img:nth-of-type(even) {
+    animation-name: behind;
+}
+
+#Home .container>img:nth-of-type(1) {
+    top: 17%;
+    left: -10%;
+}
+
+#Home .container>img:nth-of-type(2) {
+    top: 35%;
+    right: -10%;
+    transform: translate(-50%, -50%) rotateY(180deg);
+}
+
+#Home .container>img:nth-of-type(3) {
+    top: 52%;
+    left: -10%;
+}
+
+#Home .container>img:nth-of-type(4) {
+    top: 70%;
+    right: -10%;
+    transform: translate(-50%, -50%) rotateY(180deg);
+}
+
+#Home .container>img:nth-of-type(5) {
+    top: 88%;
+    left: -10%;
+}
+
+#Home .container .content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 40px;
+    width: 100%;
+    height: 90%;
+    position: relative;
+}
+
+#Home .container button {
+    padding: 10px 30px;
+    width: 35%;
+    max-width: 330px;
+}
+
+#Home .container footer {
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+#Game {
+    background-color: rgba(0, 0, 0, 0.758);
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    display: flex;
+    top: 0;
+    left: 0;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    z-index: -1;
+    opacity: 0;
+    transition-duration: 0.5s;
+}
+
+#Game.active {
+    z-index: 5;
+    opacity: 1;
+}
+
+#Game .title-game {
+    width: 50%;
+    position: absolute;
+    top: 80px;
+    display: flex;
+    height: 15%;
+    justify-content: space-around;
+    /* background-color: #927; */
+}
+
+#Game .title-game .counter-number, #Game .title-game .highest-number {
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#Game .title-game>i {
+    top: 20px;
+    right: 5px;
+    position: absolute;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+#Game .title-game .MutedSoundsImages {
+    position: absolute;
+    right: 0;
+    top: 70px;
+    width: 40px;
+    height: 35px;
+    cursor: pointer;
+}
+
+#Game .title-game .MutedSoundsImages .soundOn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    opacity: 1;
+    transition-duration: .3s;
+}
+
+#Game .title-game .MutedSoundsImages .soundOn.active {
+    opacity: 0;
+}
+
+#Game .title-game .MutedSoundsImages .soundOff {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    opacity: 0;
+    transition-duration: .3s;
+}
+
+#Game .title-game .MutedSoundsImages .soundOff.active {
+    opacity: 1;
+}
+
+/* Game Frame */
+
+#Game .game-frame {
+    transform: scale(1.5);
+    width: 325px;
+    height: 150px;
+    background-color: #100e0e;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: double;
+    border-color: rgb(0, 0, 172);
+    border-width: 10px;
+    box-sizing: content-box;
+}
+
+.game-frame .box-game {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(1.0);
+    height: 100%;
+    width: 100%;
+}
+
+.game-frame .player {
+    position: absolute;
+    z-index: 10;
+}
+
+.game-frame .player,
+.game-frame .food {
+    width: 25px;
+    height: 25px;
+}
+
+.game-frame .player.top {
+    transform: rotate(-90deg);
+}
+
+.game-frame .player.right {
+    transform: rotate(0deg);
+}
+
+.game-frame .player.bottom {
+    transform: rotate(90deg);
+}
+
+.game-frame .player.left {
+    transform: rotateY(180deg);
+}
+
+.game-frame .food {
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+    top: 125px;
+    left: 150px;
+    position: relative;
+}
+
+.game-frame .food span {
+    width: 50%;
+    height: 50%;
+    background-color: #ff0;
+    border-radius: 100%;
+    display: block;
+}
+
+/* Design Game */
+
+#Game .game-frame .wall:nth-of-type(1) {}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#Game .controls-game {
+    position: absolute;
+    bottom: 7%;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 15%;
+    width: 200px;
+    /* background-color: #205; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Game .controls-game .control {
+    display: flex;
+    justify-content: center;
+}
+
+#Game .controls-game .control .control-move {
+    padding: 10px 15px;
+    display: block;
+}
+
+#Game .controls-game .control .control-move:active,
+#Game .controls-game .control .control-move.active {
+    background-color: #000;
+    color: #fff;
+    /* 
+    animation-name: ControlGame;
+    animation-timing-function: linear;
+    animation-duration: .3s;
+    animation-iteration-count: 1;
+    animation-direction: normal; */
+}
+
+/* Settings */
+#Settings {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.758);
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: -1;
+    opacity: 0;
+    transition-duration: 0.5s;
+}
+
+#Settings.active {
+    z-index: 3;
+    opacity: 1;
+}
+
+#Settings .box {
+    width: 450px;
+    height: 300px;
+    background-color: rgb(63, 63, 63);
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: space-around;
+    position: relative;
+    border-style: outset;
+    border-color: rgba(176, 176, 176, 0.507);
+}
+
+#Settings .box i {
+    font-size: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+#Settings .box .row .lineSettings {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 20px;
+}
+
+#Settings .box .row .lineSettings:focus {
+    box-shadow: none;
+    outline: none;
+}
+
+#Settings .box .row .lineSettings:focus-visible {
+    outline: none;
+}
+
+#Settings .box .row .lineSettings button:not(.selected) {
+    background-color: #f0f0f070;
+}

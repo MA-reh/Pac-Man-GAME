@@ -1,0 +1,220 @@
+@media (max-width: 1300px) {
+
+    /* Home */
+    #Home .container>img {
+        animation-duration: 2s;
+        width: 40px;
+        height: 40px;
+    }
+
+    #Home .container button {
+        width: 60%;
+        font-size: 12px;
+    }
+
+    #Home .container footer p {
+        font-size: 15px;
+    }
+
+    /* Settings */
+    #Settings .box {
+        width: 300px;
+    }
+
+    /* Game Frame */
+
+
+    #Game .title-game {
+        width: 100%;
+        height: 20%;
+    }
+
+
+    #Game .title-game .counter-number, #Game .title-game .highest-number {
+        justify-content: center;
+    }
+
+    #Game .title-game h5 {
+        font-size: 15px;
+    }
+
+    .toggleSwitch {
+        width: 50px;
+        height: 50px;
+        right: 45px;
+        top: 10px;
+    }
+
+    #Game .game-frame {
+        transform: scale(0.85);
+    }
+
+
+
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 371px) and (max-width: 1300px) {
+
+
+    /* Settings */
+    #Settings .box {
+        width: 350px;
+    }
+
+    /* Game Frame */
+
+
+    #Game .title-game {
+        width: 100%;
+        height: 20%;
+        top: 60px;
+    }
+
+    #Game .title-game h5 {
+        font-size: 15px;
+    }
+
+    #Game .title-game>i {
+        top: 20px;
+        right: 40px;
+    }
+
+    .toggleSwitch {
+        width: 50px;
+        height: 50px;
+        right: 80px;
+        top: 10px;
+    }
+
+    #Game .game-frame {
+        transform: scale(1.0);
+    }
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 576px) and (max-width: 1300px) {
+
+    /* Home */
+    #Home .container>img {
+        animation-duration: 3s;
+        width: 45px;
+        height: 45px;
+    }
+
+    #Home .container button {
+        width: 60%;
+        font-size: 14px;
+    }
+
+    #Home .container footer p {
+        font-size: 14px;
+    }
+
+    /* Settings */
+    #Settings .box {
+        width: 450px;
+    }
+
+
+    /* Game Frame */
+
+    #Game .title-game {
+        width: 90%;
+        top: 60px;
+        height: 15%;
+    }
+
+    #Game .title-game .counter-number, #Game .title-game .highest-number {
+        justify-content: center;
+    }
+
+    #Game .title-game h5 {
+        font-size: 15px;
+    }
+
+    #Game .title-game>i {
+        top: 10px;
+        right: 5px;
+    }
+
+    .toggleSwitch {
+        right: 0;
+        top: 40px;
+    }
+
+    #Game .game-frame {
+        transform: scale(1.3);
+    }
+
+
+
+}
+
+@media (min-width: 768px) and (max-width: 1300px) {
+
+
+    /* Home */
+    #Home .container>img {
+        animation-duration: 4s;
+        width: 50px;
+        height: 50px;
+    }
+
+    /* Game Frame */
+
+    #Game .title-game {
+        width: 80%;
+        top: 80px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1300px) {
+
+    /* Home */
+    #Home .container>img {
+        animation-duration: 4s;
+        width: 50px;
+        height: 50px;
+    }
+
+    #Home .container button {
+        width: 35%;
+        font-size: 16px;
+    }
+
+    #Home .container footer p {
+        font-size: 16px;
+    }
+
+    /* Game Frame */
+
+
+    #Game .title-game {
+        width: 75%;
+    }
+
+    #Game .game-frame {
+        transform: scale(1.4);
+    }
+
+
+}
+
+@media (min-width: 1200px) and (max-width: 1300px) {}
+
+@media (min-width: 1299px) and (max-width: 1400px) {}

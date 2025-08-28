@@ -1,0 +1,19 @@
+@keyframes strate {
+    0% {
+        left: -10%;
+    }
+
+    100% {
+        left: 110%;
+    }
+}
+
+@keyframes behind {
+    0% {
+        right: -10%;
+    }
+
+    100% {
+        right: 110%;
+    }
+}
